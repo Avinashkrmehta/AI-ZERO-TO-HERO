@@ -67,14 +67,14 @@
 
 # ➗ Month 2: Mathematics Core
 
-> 📆 Weeks 5–8 · Pair every concept with NumPy code.
+> 📆 Weeks 5–8 · Pair every concept with NumPy code. · 📘 **Deep notes:** click a week number below, or open the [Month 2 notes index](notes/month-02/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **5**<br>Linear algebra | 🔴 Dot product, norms<br>🔴 Matrix multiplication, inverse<br>🔴 Eigenvalues, eigenvectors<br>🔴 SVD<br>🟡 Rank, span, basis, determinant | Eigendecomposition and SVD in NumPy. Compress an image with truncated SVD. | Notebook: image compression with SVD |
-| **6**<br>Calculus | 🔴 Derivatives, chain rule<br>🔴 Partial derivatives, gradient<br>🔴 Computational graph<br>🟡 Jacobian, Hessian, integrals | Numerical differentiation. Gradient descent on 1D and 2D functions, with the path plotted. | Notebook: gradient descent visualized |
-| **7**<br>Probability | 🔴 Conditional probability, Bayes<br>🔴 PMF, PDF, CDF<br>🔴 Expectation, variance, covariance<br>🔴 Gaussian, Binomial, Poisson<br>🟢 Beta, Gamma, Dirichlet | Simulate distributions. Verify the law of large numbers and the central limit theorem. | Notebook: probability simulations |
-| **8**<br>Statistics and information | 🔴 Bias-variance tradeoff<br>🔴 MLE<br>🔴 Entropy, cross-entropy, KL<br>🟡 Confidence intervals, hypothesis tests, A/B<br>🟡 MAP | Fit a Gaussian by MLE by hand and in code. Analyze a synthetic A/B test. | Notebook: MLE and cross-entropy from scratch |
+| **[5 📘](notes/month-02/week-05-linear-algebra.md)**<br>Linear algebra | 🔴 Dot product, norms<br>🔴 Matrix multiplication, inverse<br>🔴 Eigenvalues, eigenvectors<br>🔴 SVD<br>🟡 Rank, span, basis, determinant | Eigendecomposition and SVD in NumPy. Compress an image with truncated SVD. | Notebook: image compression with SVD |
+| **[6 📘](notes/month-02/week-06-calculus.md)**<br>Calculus | 🔴 Derivatives, chain rule<br>🔴 Partial derivatives, gradient<br>🔴 Computational graph<br>🟡 Jacobian, Hessian, integrals | Numerical differentiation. Gradient descent on 1D and 2D functions, with the path plotted. | Notebook: gradient descent visualized |
+| **[7 📘](notes/month-02/week-07-probability.md)**<br>Probability | 🔴 Conditional probability, Bayes<br>🔴 PMF, PDF, CDF<br>🔴 Expectation, variance, covariance<br>🔴 Gaussian, Binomial, Poisson<br>🟢 Beta, Gamma, Dirichlet | Simulate distributions. Verify the law of large numbers and the central limit theorem. | Notebook: probability simulations |
+| **[8 📘](notes/month-02/week-08-statistics-mle-information-theory.md)**<br>Statistics and information | 🔴 Bias-variance tradeoff<br>🔴 MLE<br>🔴 Entropy, cross-entropy, KL<br>🟡 Confidence intervals, hypothesis tests, A/B<br>🟡 MAP | Fit a Gaussian by MLE by hand and in code. Analyze a synthetic A/B test. | Notebook: MLE and cross-entropy from scratch |
 
 > 🏁 **Checkpoint:** derive the gradient of MSE and logistic loss by hand. Explain how the chain rule leads to backpropagation.
 
@@ -82,27 +82,27 @@
 
 # 📊 Month 3: Classical ML I
 
-> 📆 Weeks 9–12 · Andrew Ng's ML Specialization + scikit-learn
+> 📆 Weeks 9–12 · Andrew Ng's ML Specialization + scikit-learn · 📘 **Deep notes:** click a week number below, or open the [Month 3 notes index](notes/month-03/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **9**<br>Linear regression | 🔴 ML workflow, train/val/test<br>🔴 Overfitting, data leakage<br>🔴 MSE, normal equation<br>🔴 Gradient descent | Linear regression from scratch (both methods). Compare with scikit-learn. | `linear_regression.py` + notebook |
-| **10**<br>Logistic regression | 🔴 Sigmoid, cross-entropy<br>🔴 Decision boundary<br>🔴 L1, L2, elastic net<br>🟡 Polynomial features | Logistic regression from scratch with L2. Plot decision boundaries. | `logistic_regression.py` + notebook |
-| **11**<br>Evaluation and trees | 🔴 Precision, recall, F1<br>🔴 Confusion matrix, ROC-AUC, PR<br>🔴 RMSE, MAE, R²<br>🔴 k-fold, stratified CV<br>🔴 Decision trees (Gini, entropy) | Decision tree from scratch. A reusable metrics helper. | `decision_tree.py` + metrics notebook |
-| **12**<br>Ensembles | 🔴 Random forests, bagging<br>🔴 XGBoost, LightGBM, CatBoost<br>🟡 Hyperparameter tuning<br>🟢 AdaBoost | Kaggle **Titanic** with a pipeline, cross-validation, and tuning. | Kaggle submission + write-up |
+| **[9 📘](notes/month-03/week-09-ml-workflow-and-linear-regression.md)**<br>Linear regression | 🔴 ML workflow, train/val/test<br>🔴 Overfitting, data leakage<br>🔴 MSE, normal equation<br>🔴 Gradient descent | Linear regression from scratch (both methods). Compare with scikit-learn. | `linear_regression.py` + notebook |
+| **[10 📘](notes/month-03/week-10-logistic-regression-and-regularization.md)**<br>Logistic regression | 🔴 Sigmoid, cross-entropy<br>🔴 Decision boundary<br>🔴 L1, L2, elastic net<br>🟡 Polynomial features | Logistic regression from scratch with L2. Plot decision boundaries. | `logistic_regression.py` + notebook |
+| **[11 📘](notes/month-03/week-11-evaluation-metrics-and-decision-trees.md)**<br>Evaluation and trees | 🔴 Precision, recall, F1<br>🔴 Confusion matrix, ROC-AUC, PR<br>🔴 RMSE, MAE, R²<br>🔴 k-fold, stratified CV<br>🔴 Decision trees (Gini, entropy) | Decision tree from scratch. A reusable metrics helper. | `decision_tree.py` + metrics notebook |
+| **[12 📘](notes/month-03/week-12-ensembles-and-titanic.md)**<br>Ensembles | 🔴 Random forests, bagging<br>🔴 XGBoost, LightGBM, CatBoost<br>🟡 Hyperparameter tuning<br>🟢 AdaBoost | Kaggle **Titanic** with a pipeline, cross-validation, and tuning. | Kaggle submission + write-up |
 
 ---
 
 # 📊 Month 4: Classical ML II
 
-> 📆 Weeks 13–16
+> 📆 Weeks 13–16 · 📘 **Deep notes:** click a week number below, or open the [Month 4 notes index](notes/month-04/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **13**<br>More algorithms | 🟡 SVM, kernels<br>🟡 k-NN<br>🟡 Naive Bayes<br>🟡 Stacking, ensembling | Compare 6 algorithms on one dataset with the same CV setup. | Model comparison notebook |
-| **14**<br>Unsupervised | 🔴 k-means<br>🔴 PCA (link to SVD)<br>🟡 DBSCAN, hierarchical<br>🟡 GMM, EM<br>🟡 t-SNE, UMAP, Isolation Forest | k-means and PCA from scratch. Cluster a real dataset. | `kmeans.py`, `pca.py` + notebook |
-| **15**<br>Features and pipelines | 🔴 Missing values, outliers<br>🔴 Encoding, scaling<br>🔴 sklearn `Pipeline`<br>🟡 Imbalanced data, SHAP<br>🟢 Calibration | Rebuild an earlier project as a clean pipeline. Handle a fraud-style imbalanced set. | Imbalanced classification notebook |
-| **16**<br>Recommenders, time series, SQL | 🟡 Collaborative filtering, matrix factorization<br>🟡 ARIMA, Prophet, lag features<br>🔴 SQL: JOIN, GROUP BY, windows | Kaggle **House Prices** end to end. 30 SQL practice queries. | Kaggle submission + SQL file |
+| **[13 📘](notes/month-04/week-13-more-algorithms.md)**<br>More algorithms | 🟡 SVM, kernels<br>🟡 k-NN<br>🟡 Naive Bayes<br>🟡 Stacking, ensembling | Compare 6 algorithms on one dataset with the same CV setup. | Model comparison notebook |
+| **[14 📘](notes/month-04/week-14-unsupervised-learning.md)**<br>Unsupervised | 🔴 k-means<br>🔴 PCA (link to SVD)<br>🟡 DBSCAN, hierarchical<br>🟡 GMM, EM<br>🟡 t-SNE, UMAP, Isolation Forest | k-means and PCA from scratch. Cluster a real dataset. | `kmeans.py`, `pca.py` + notebook |
+| **[15 📘](notes/month-04/week-15-feature-engineering-and-pipelines.md)**<br>Features and pipelines | 🔴 Missing values, outliers<br>🔴 Encoding, scaling<br>🔴 sklearn `Pipeline`<br>🟡 Imbalanced data, SHAP<br>🟢 Calibration | Rebuild an earlier project as a clean pipeline. Handle a fraud-style imbalanced set. | Imbalanced classification notebook |
+| **[16 📘](notes/month-04/week-16-recommenders-time-series-sql.md)**<br>Recommenders, time series, SQL | 🟡 Collaborative filtering, matrix factorization<br>🟡 ARIMA, Prophet, lag features<br>🔴 SQL: JOIN, GROUP BY, windows | Kaggle **House Prices** end to end. 30 SQL practice queries. | Kaggle submission + SQL file |
 
 > 🏁 **Checkpoint:** two Kaggle tabular projects with pipelines, plus from-scratch linear regression, logistic regression, decision tree, k-means, and PCA.
 
@@ -110,27 +110,27 @@
 
 # 🧠 Month 5: Deep Learning I
 
-> 📆 Weeks 17–20 · Karpathy "Zero to Hero", fast.ai, d2l.ai
+> 📆 Weeks 17–20 · Karpathy "Zero to Hero", fast.ai, d2l.ai · 📘 **Deep notes:** click a week number below, or open the [Month 5 notes index](notes/month-05/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **17**<br>Backprop from scratch | 🔴 Neuron, layers<br>🔴 ReLU, GELU, sigmoid, softmax<br>🔴 Forward pass, loss<br>🔴 Backpropagation | Follow micrograd: a tiny autograd engine and small MLP, no framework. | micrograd-style repo |
-| **18**<br>PyTorch | 🔴 Tensors, autograd<br>🔴 `nn.Module`, `Dataset`, `DataLoader`<br>🔴 Training and validation loops<br>🔴 Checkpointing, shape debugging | MLP on MNIST or Fashion-MNIST with a clean training loop. | Reusable `train.py` template |
-| **19**<br>Optimization | 🔴 SGD, momentum, Adam, AdamW<br>🔴 LR schedules, warmup<br>🔴 BatchNorm, LayerNorm<br>🔴 Dropout, weight decay<br>🟡 Initialization, mixed precision | Controlled experiments: same model, different optimizers and regularizers. | Experiment comparison notebook |
-| **20**<br>Diagnosing training | 🔴 Exploding, vanishing gradients<br>🔴 Bad learning rates<br>🟡 TensorBoard, W&B<br>🟢 TensorFlow, JAX | Karpathy makemore parts 1–3: character-level language model with an MLP. | Character-level model + experiment log |
+| **[17 📘](notes/month-05/week-17-neural-networks-and-backprop.md)**<br>Backprop from scratch | 🔴 Neuron, layers<br>🔴 ReLU, GELU, sigmoid, softmax<br>🔴 Forward pass, loss<br>🔴 Backpropagation | Follow micrograd: a tiny autograd engine and small MLP, no framework. | micrograd-style repo |
+| **[18 📘](notes/month-05/week-18-pytorch-fundamentals.md)**<br>PyTorch | 🔴 Tensors, autograd<br>🔴 `nn.Module`, `Dataset`, `DataLoader`<br>🔴 Training and validation loops<br>🔴 Checkpointing, shape debugging | MLP on MNIST or Fashion-MNIST with a clean training loop. | Reusable `train.py` template |
+| **[19 📘](notes/month-05/week-19-optimization-and-regularization.md)**<br>Optimization | 🔴 SGD, momentum, Adam, AdamW<br>🔴 LR schedules, warmup<br>🔴 BatchNorm, LayerNorm<br>🔴 Dropout, weight decay<br>🟡 Initialization, mixed precision | Controlled experiments: same model, different optimizers and regularizers. | Experiment comparison notebook |
+| **[20 📘](notes/month-05/week-20-diagnosing-training-and-makemore.md)**<br>Diagnosing training | 🔴 Exploding, vanishing gradients<br>🔴 Bad learning rates<br>🟡 TensorBoard, W&B<br>🟢 TensorFlow, JAX | Karpathy makemore parts 1–3: character-level language model with an MLP. | Character-level model + experiment log |
 
 ---
 
 # 🧠 Month 6: Deep Learning II
 
-> 📆 Weeks 21–24
+> 📆 Weeks 21–24 · 📘 **Deep notes:** click a week number below, or open the [Month 6 notes index](notes/month-06/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **21**<br>CNNs | 🔴 Convolution, padding, stride<br>🔴 Pooling, receptive field<br>🔴 LeNet, AlexNet, VGG | Train a CNN on CIFAR-10. | CNN notebook with error analysis |
-| **22**<br>ResNet and transfer learning | 🔴 Residual connections, ResNet<br>🔴 Transfer learning, fine-tuning<br>🟢 EfficientNet, MobileNet, ConvNeXt | Fine-tune a pretrained ResNet on a custom image dataset. | Image classifier with a demo |
-| **23**<br>Vision survey | 🟡 YOLO detection<br>🟡 U-Net, SAM segmentation<br>🟡 Vision Transformers, CLIP<br>🟢 OCR, pose estimation | Run YOLO on your images. Try CLIP zero-shot classification. | Vision demo notebook |
-| **24**<br>Embeddings and sequences | 🔴 Word2Vec, GloVe<br>🔴 Attention (Bahdanau)<br>🟡 RNN, LSTM, GRU, seq2seq<br>🟡 Autoencoders | Small RNN/LSTM on text. A simple attention layer. | Sequence model notebook |
+| **[21 📘](notes/month-06/week-21-convolutional-neural-networks.md)**<br>CNNs | 🔴 Convolution, padding, stride<br>🔴 Pooling, receptive field<br>🔴 LeNet, AlexNet, VGG | Train a CNN on CIFAR-10. | CNN notebook with error analysis |
+| **[22 📘](notes/month-06/week-22-resnet-and-transfer-learning.md)**<br>ResNet and transfer learning | 🔴 Residual connections, ResNet<br>🔴 Transfer learning, fine-tuning<br>🟢 EfficientNet, MobileNet, ConvNeXt | Fine-tune a pretrained ResNet on a custom image dataset. | Image classifier with a demo |
+| **[23 📘](notes/month-06/week-23-vision-survey.md)**<br>Vision survey | 🟡 YOLO detection<br>🟡 U-Net, SAM segmentation<br>🟡 Vision Transformers, CLIP<br>🟢 OCR, pose estimation | Run YOLO on your images. Try CLIP zero-shot classification. | Vision demo notebook |
+| **[24 📘](notes/month-06/week-24-embeddings-sequences-and-attention.md)**<br>Embeddings and sequences | 🔴 Word2Vec, GloVe<br>🔴 Attention (Bahdanau)<br>🟡 RNN, LSTM, GRU, seq2seq<br>🟡 Autoencoders | Small RNN/LSTM on text. A simple attention layer. | Sequence model notebook |
 
 > 🏁 **Midpoint checkpoint:** write a full PyTorch training loop with no tutorial, fine-tune a pretrained model, and explain backprop on a whiteboard. Redo any 🔴 topic you can't explain, and adjust the plan if you are ahead or behind.
 
@@ -138,14 +138,14 @@
 
 # 🔧 Month 7: Transformers from Scratch
 
-> 📆 Weeks 25–28 · Karpathy "Let's build GPT", The Illustrated Transformer
+> 📆 Weeks 25–28 · Karpathy "Let's build GPT", The Illustrated Transformer · 📘 **Deep notes:** click a week number below, or open the [Month 7 notes index](notes/month-07/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **25**<br>Tokenization | 🔴 BPE, WordPiece, SentencePiece<br>🔴 Embeddings<br>🔴 Next-token objective, perplexity | BPE tokenizer from scratch. Bigram language model. | Tokenizer + bigram model repo |
-| **26**<br>Self-attention | 🔴 Scaled dot-product attention<br>🔴 Multi-head attention<br>🔴 Causal masking<br>🔴 Sinusoidal, RoPE positions | Attention and multi-head attention from scratch. Verify shapes and masks. | `attention.py` with shape tests |
-| **27**<br>Mini-GPT | 🔴 Feed-forward block<br>🔴 Residuals<br>🔴 LayerNorm, RMSNorm<br>🔴 Decoder-only architecture | Build and train a mini-GPT on Shakespeare. Generate text. | `mini_gpt` repo with train and sample scripts |
-| **28**<br>Decoding and pretrained models | 🔴 Greedy, beam, top-k, top-p, temperature<br>🔴 BERT vs GPT vs T5<br>🔴 Hugging Face transformers<br>🟡 KV cache, FlashAttention, GQA, scaling laws | Load GPT-2 and BERT. Write your own sampling functions. | Decoding strategy comparison notebook |
+| **[25 📘](notes/month-07/week-25-tokenization-and-language-modeling.md)**<br>Tokenization | 🔴 BPE, WordPiece, SentencePiece<br>🔴 Embeddings<br>🔴 Next-token objective, perplexity | BPE tokenizer from scratch. Bigram language model. | Tokenizer + bigram model repo |
+| **[26 📘](notes/month-07/week-26-self-attention.md)**<br>Self-attention | 🔴 Scaled dot-product attention<br>🔴 Multi-head attention<br>🔴 Causal masking<br>🔴 Sinusoidal, RoPE positions | Attention and multi-head attention from scratch. Verify shapes and masks. | `attention.py` with shape tests |
+| **[27 📘](notes/month-07/week-27-mini-gpt.md)**<br>Mini-GPT | 🔴 Feed-forward block<br>🔴 Residuals<br>🔴 LayerNorm, RMSNorm<br>🔴 Decoder-only architecture | Build and train a mini-GPT on Shakespeare. Generate text. | `mini_gpt` repo with train and sample scripts |
+| **[28 📘](notes/month-07/week-28-decoding-and-pretrained-models.md)**<br>Decoding and pretrained models | 🔴 Greedy, beam, top-k, top-p, temperature<br>🔴 BERT vs GPT vs T5<br>🔴 Hugging Face transformers<br>🟡 KV cache, FlashAttention, GQA, scaling laws | Load GPT-2 and BERT. Write your own sampling functions. | Decoding strategy comparison notebook |
 
 > 🏁 **Checkpoint:** explain every line of your own GPT, including the tensor shapes at each step.
 
@@ -153,27 +153,27 @@
 
 # 🤖 Month 8: Building with LLMs
 
-> 📆 Weeks 29–32 · Highest practical return. Learn raw API calls before frameworks.
+> 📆 Weeks 29–32 · Highest practical return. Learn raw API calls before frameworks. · 📘 **Deep notes:** click a week number below, or open the [Month 8 notes index](notes/month-08/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **29**<br>APIs and prompting | 🔴 LLM APIs, streaming<br>🔴 Token costs, rate limits<br>🔴 Zero/few-shot, chain-of-thought<br>🔴 Structured JSON output | CLI assistant with streaming, retries, and cost logging. | CLI assistant repo |
-| **30**<br>RAG basics | 🔴 Embeddings, semantic search<br>🔴 FAISS, Chroma, pgvector<br>🔴 Chunking, retrieval, citations | RAG over your own documents, with no framework. | RAG v1 repo |
-| **31**<br>Advanced RAG and evaluation | 🔴 Hybrid search (BM25 + vector)<br>🔴 Reranking, query rewriting<br>🔴 Eval sets, LLM-as-judge<br>🟡 LangChain, LlamaIndex | Create a 50-question eval set. Measure v1, improve, re-measure. | RAG v2 + before/after evaluation report |
-| **32**<br>Tools and agents | 🔴 Function calling<br>🔴 ReAct loops, planning, memory<br>🟡 MCP, multi-agent, LangGraph<br>🟡 Vision, speech, Whisper | A research-assistant agent with search, calculator, files, step limits, and logging. | Agent repo with traces |
+| **[29 📘](notes/month-08/week-29-apis-and-prompting.md)**<br>APIs and prompting | 🔴 LLM APIs, streaming<br>🔴 Token costs, rate limits<br>🔴 Zero/few-shot, chain-of-thought<br>🔴 Structured JSON output | CLI assistant with streaming, retries, and cost logging. | CLI assistant repo |
+| **[30 📘](notes/month-08/week-30-rag-basics.md)**<br>RAG basics | 🔴 Embeddings, semantic search<br>🔴 FAISS, Chroma, pgvector<br>🔴 Chunking, retrieval, citations | RAG over your own documents, with no framework. | RAG v1 repo |
+| **[31 📘](notes/month-08/week-31-advanced-rag-and-evaluation.md)**<br>Advanced RAG and evaluation | 🔴 Hybrid search (BM25 + vector)<br>🔴 Reranking, query rewriting<br>🔴 Eval sets, LLM-as-judge<br>🟡 LangChain, LlamaIndex | Create a 50-question eval set. Measure v1, improve, re-measure. | RAG v2 + before/after evaluation report |
+| **[32 📘](notes/month-08/week-32-tools-and-agents.md)**<br>Tools and agents | 🔴 Function calling<br>🔴 ReAct loops, planning, memory<br>🟡 MCP, multi-agent, LangGraph<br>🟡 Vision, speech, Whisper | A research-assistant agent with search, calculator, files, step limits, and logging. | Agent repo with traces |
 
 ---
 
 # 🤖 Month 9: Training, Fine-Tuning, Evaluating LLMs
 
-> 📆 Weeks 33–36
+> 📆 Weeks 33–36 · 📘 **Deep notes:** click a week number below, or open the [Month 9 notes index](notes/month-09/README.md).
 
 | Week | 📖 Learn | 🛠️ Build | ✅ Deliverable |
 |:---:|---|---|---|
-| **33**<br>Supervised fine-tuning | 🔴 Pretraining objectives<br>🔴 SFT, instruction tuning<br>🔴 HF `datasets`, `trl`, `Trainer`<br>🟡 Data curation, dedup | Prepare an instruction dataset. Fine-tune a small model. | SFT notebook (Colab or Kaggle GPU) |
-| **34**<br>LoRA and QLoRA | 🔴 LoRA, QLoRA<br>🟡 Adapters, `peft`<br>🟢 FSDP, ZeRO, parallelism | QLoRA-fine-tune a 1–3B open model on a task. Compare to the base model. | Fine-tune + before/after evaluation |
-| **35**<br>Alignment and efficiency | 🟡 RLHF, DPO, RLVR<br>🟡 Distillation, synthetic data<br>🟡 INT8, 4-bit, GGUF, GPTQ, AWQ<br>🟡 Ollama, llama.cpp, vLLM | Run a quantized model locally. Benchmark speed, memory, and quality. | Quantization benchmark notebook |
-| **36**<br>Evaluation and security | 🔴 Custom eval sets<br>🔴 Hallucination, grounding<br>🔴 Prompt injection, jailbreaks<br>🟡 Guardrails, bias, tracing<br>🟢 Interpretability | An evaluation harness. Red-team your own RAG app and agent, then fix the findings. | Harness + red-team report |
+| **[33 📘](notes/month-09/week-33-supervised-fine-tuning.md)**<br>Supervised fine-tuning | 🔴 Pretraining objectives<br>🔴 SFT, instruction tuning<br>🔴 HF `datasets`, `trl`, `Trainer`<br>🟡 Data curation, dedup | Prepare an instruction dataset. Fine-tune a small model. | SFT notebook (Colab or Kaggle GPU) |
+| **[34 📘](notes/month-09/week-34-lora-and-qlora.md)**<br>LoRA and QLoRA | 🔴 LoRA, QLoRA<br>🟡 Adapters, `peft`<br>🟢 FSDP, ZeRO, parallelism | QLoRA-fine-tune a 1–3B open model on a task. Compare to the base model. | Fine-tune + before/after evaluation |
+| **[35 📘](notes/month-09/week-35-alignment-and-efficiency.md)**<br>Alignment and efficiency | 🟡 RLHF, DPO, RLVR<br>🟡 Distillation, synthetic data<br>🟡 INT8, 4-bit, GGUF, GPTQ, AWQ<br>🟡 Ollama, llama.cpp, vLLM | Run a quantized model locally. Benchmark speed, memory, and quality. | Quantization benchmark notebook |
+| **[36 📘](notes/month-09/week-36-evaluation-and-security.md)**<br>Evaluation and security | 🔴 Custom eval sets<br>🔴 Hallucination, grounding<br>🔴 Prompt injection, jailbreaks<br>🟡 Guardrails, bias, tracing<br>🟢 Interpretability | An evaluation harness. Red-team your own RAG app and agent, then fix the findings. | Harness + red-team report |
 
 ---
 
